@@ -16,4 +16,5 @@ Here is how to do perform a release:
 2. Make sure you have edited readme.txt and stars-at-night.php, and put the new release number in the header docs
 of both files. 
 3. Commit and push to the central GitHub repo, then merge to master. 
+4. Copy the files that belong in the Wordpress release to the svn trunk directory. On my  laptop, that is under stars-at-night. Not every file in the git repo should be copied. Only the images, php, css, and readme.txt
 
